@@ -5,7 +5,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kuraimi.tech-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://kuraimi.tech)
 [![Email](https://img.shields.io/badge/Email-alkuraimiahmad%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alkuraimiahmad@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Indonesia-10B981?style=for-the-badge&logo=googlemaps&logoColor=white)](https://kuraimi.tech)
+[![Location](https://img.shields.io/badge/Location-Taiwan-10B981?style=for-the-badge&logo=googlemaps&logoColor=white)](https://kuraimi.tech)
 
 </div>
 
